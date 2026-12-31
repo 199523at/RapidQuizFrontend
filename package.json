@@ -11,9 +11,12 @@
     "build": "vue-tsc --build && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
+    "@fontsource/inter": "^6.0.2",
+    "@fontsource/space-grotesk": "^6.0.2",
     "axios": "^1.23.0",
     "pinia": "^3.0.4",
     "vue": "~3.5",
@@ -21,6 +24,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.1",
     "@tailwindcss/vite": "~4.3",
     "@vitejs/plugin-vue": "^6.1.2",
     "@vue/eslint-config-typescript": "^14.9.0",

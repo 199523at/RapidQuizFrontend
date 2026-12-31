@@ -6,3 +6,5 @@ dist/
 .idea/
 .venv/
 *.tsbuildinfo
+test-results/
+playwright-report/

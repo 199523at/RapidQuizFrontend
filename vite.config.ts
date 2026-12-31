@@ -5,5 +5,5 @@ import { defineConfig } from 'vitest/config'
 export default defineConfig({
   plugins: [vue(), tailwindcss()],
   server: { port: 5173, strictPort: true },
-  test: { environment: 'jsdom', include: ['tests/**/*.spec.ts'] },
+  test: { environment: 'jsdom', include: ['tests/*.spec.ts'] },
 })

@@ -1,6 +1,76 @@
 {
-  "app": {
-    "title": "Rapid Quiz",
-    "slogan": "20 soru. 5 saniye. Tek şans."
+  "app": { "title": "Rapid Quiz", "slogan": "20 soru. 10 saniye. Tek şans." },
+  "home": {
+    "leaderboard": "Skor Tablosu",
+    "loading": "Kategoriler yükleniyor…",
+    "retry": "Tekrar dene",
+    "badge": "Kayıt yok, hemen oyna",
+    "headline": "Ne kadar hızlı",
+    "highlight": "düşünebilirsin?",
+    "pick": "Kategorini seç",
+    "play": "Oyna",
+    "champions": "Şu anki şampiyonlar",
+    "steps": [
+      { "title": "Kategori seç", "text": "Yazılımdan fiziğe beş alandan birini aç." },
+      { "title": "Hızlı cevapla", "text": "Ne kadar erken doğru cevap verirsen o kadar çok puan." },
+      { "title": "Zirveye yaz", "text": "Adını kaydet, ilk 10'a adını yazdır." }
+    ]
+  },
+  "countdown": {
+    "rules": [
+      "20 soru, her biri için 10 saniye.",
+      "Doğru cevap 100 puan ve hız bonusu; yanlış cevap puan düşürür.",
+      "Geri dönüş yok. 1–4 tuşlarıyla da cevaplayabilirsin."
+    ]
+  },
+  "question": {
+    "progress": "{position} / {total}",
+    "streak": "{count} seri",
+    "timeLeft": "Kalan süre",
+    "correct": "Doğru! +{points}",
+    "wrong": "Yanlış {points}",
+    "timeout": "Süre doldu",
+    "loading": "Soru yükleniyor…",
+    "leave": "Oyundan çıkarsan skorun kaydedilmez. Çıkılsın mı?"
+  },
+  "result": {
+    "great": "Efsane performans!",
+    "good": "Güzel oyun!",
+    "keep": "Bir tur daha?",
+    "score": "puan",
+    "correct": "Doğru",
+    "average": "Ortalama süre",
+    "seconds": "{value} sn",
+    "estimated": "Tahmini sıran: {rank}",
+    "saved": "Kaydedildi! Sıran: {rank}",
+    "nameLabel": "Skor tablosu için adın",
+    "namePlaceholder": "2–20 karakter",
+    "save": "Kaydet",
+    "again": "Tekrar Oyna",
+    "change": "Kategori Değiştir",
+    "leaderboard": "Skor tablosunu gör"
+  },
+  "leaderboard": {
+    "title": "Skor Tablosu",
+    "all": "Tümü",
+    "empty": "Henüz skor yok. İlk sen ol!",
+    "rank": "Sıra",
+    "name": "Ad",
+    "category": "Kategori",
+    "score": "Puan",
+    "yourRank": "Senin sıran: {rank}",
+    "correct": "doğru",
+    "home": "Ana sayfa"
+  },
+  "errors": {
+    "network": "Sunucuya ulaşılamadı.",
+    "rate_limited": "Çok hızlı denedin. Bir dakika bekleyip tekrar dene.",
+    "game_expired": "Oyunun süresi doldu.",
+    "not_enough_questions": "Bu kategoride henüz yeterli soru yok.",
+    "invalid_category": "Kategori bulunamadı.",
+    "invalid_name": "Bu ad kullanılamaz. 2–20 karakter; harf, rakam, boşluk ve _-.",
+    "score_already_saved": "Bu oyunun skoru zaten kaydedildi.",
+    "game_not_found": "Oyun bulunamadı.",
+    "invalid_token": "Oyun oturumu geçersiz."
   }
 }
