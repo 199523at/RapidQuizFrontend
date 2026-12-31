@@ -1,0 +1,22 @@
+name: rapid-quiz-web
+
+static_sites:
+  - name: web
+    github:
+      repo: <github-kullanici>/rapid-quiz-frontend
+      branch: main
+      deploy_on_push: true
+    environment_slug: node-js
+    build_command: npm ci && npm run build
+    output_dir: dist
+    catchall_document: index.html
+    envs:
+      - key: VITE_API_BASE_URL
+        scope: BUILD_TIME
+        value: https://api.rapidquiz.app/api/v1
+
+domains:
+  - domain: rapidquiz.app
+    type: PRIMARY
+  - domain: www.rapidquiz.app
+    type: ALIAS
